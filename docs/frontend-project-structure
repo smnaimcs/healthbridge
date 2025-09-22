@@ -1,0 +1,18 @@
+frontend/
+├── public/
+│   ├── index.html
+│   └── manifest.json
+├── src/
+│   ├── components/
+│   │   ├── common/
+│   │   ├── auth/
+│   │   └── layout/
+│   ├── pages/
+│   ├── services/
+│   ├── utils/
+│   ├── hooks/
+│   ├── contexts/
+│   ├── styles/
+│   └── types/
+├── package.json
+└── vite.config.js

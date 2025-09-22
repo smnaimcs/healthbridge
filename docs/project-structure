@@ -1,0 +1,25 @@
+# Create project structure
+healthbridge/
+├── backend/
+│   ├── src/
+│   ├── pom.xml
+│   └── Dockerfile
+├── frontend/
+│   ├── src/
+│   ├── package.json
+│   └── Dockerfile
+├── realtime-api/
+│   ├── src/
+│   ├── package.json
+│   └── Dockerfile
+├── docker-compose.yml
+├── .github/
+│   └── workflows/
+├── docs/
+└── scripts/
+
+# Initialize Git with branches
+git init
+git checkout -b main
+git checkout -b develop
+git checkout -b feature/phase1-foundation

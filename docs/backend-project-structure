@@ -1,0 +1,17 @@
+backend/
+├── src/
+│   └── main/
+│       ├── java/com/healthbridge/
+│       │   ├── HealthBridgeApplication.java
+│       │   ├── config/
+│       │   ├── controller/
+│       │   ├── service/
+│       │   ├── repository/
+│       │   ├── model/
+│       │   ├── security/
+│       │   └── exception/
+│       └── resources/
+│           ├── application.yml
+│           ├── application-dev.yml
+│           ├── application-prod.yml
+│           └── db/migration/
